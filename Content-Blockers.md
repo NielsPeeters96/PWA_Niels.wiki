@@ -8,5 +8,5 @@ Is een speciale plug-in op de iPhone en iPad die via een regels-model kunnen bep
 ## 1Blocker
 Met 1Blocker kun je opdringerige advertenties en vervelende elementen op de website blokkeren. Het blokkeren zelf is supersnel, omdat Safari het zelf uitvoert. Er worden alleen filters aangeboden aan Safari die deze vervolgens toepassen op de webpagina's. Met 1Blocker laden sites gemiddeld 2-5x sneller dan normaal.
 
-`https://static.tildacdn.com/tild3963-6137-4161-a238-663337663031/Twitter_Card_optimiz.png`
+![1Blocker](https://static.tildacdn.com/tild3963-6137-4161-a238-663337663031/Twitter_Card_optimiz.png)
 
